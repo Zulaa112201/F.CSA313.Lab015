@@ -24,6 +24,7 @@ public final class Calculator {
 
     /**
      * Бүхэл тоон хуваалт: бутархай хэсгийг 0-ийн зүг таслана, жишээ нь -7 / 2 = -3.
+     * Integer.MIN_VALUE / -1 нь int-д багтахгүй тул Integer.MIN_VALUE хэвээр буцна.
      *
      * @throws IllegalArgumentException хуваагч b нь 0 үед
      */
